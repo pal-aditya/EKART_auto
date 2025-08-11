@@ -71,6 +71,3 @@ project-root/
 
 ---
 
-If you want, I can also add **example diagrams** for the workflow and infrastructure so it’s visually clear how Packer and Terraform fit together.  
-That would make this README much more beginner-friendly while still technical enough for engineers.
-
